@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+用户自定义默认样式配置
+创建日期：2026-04-03
+适用场景：商业计划书、正式文档、企业报告
+-->
+<style_config>
+  <metadata>
+    <name>User Default Styles</name>
+    <version>1.0</version>
+    <author>用户自定义</author>
+    <description>用户预设默认样式 - 黑体标题 + 宋体正文 + 楷体图注</description>
+  </metadata>
+
+  <!-- 颜色系统 -->
+  <colors>
+    <color name="primary" hex="#000000" description="黑色 - 标题"/>
+    <color name="body" hex="#000000" description="黑色 - 正文"/>
+    <color name="caption" hex="#000000" description="黑色 - 图注"/>
+  </colors>
+
+  <!-- 字体配置 -->
+  <fonts>
+    <!-- 英文字体统一使用 Times New Roman -->
+    <font_family type="title_en">Times New Roman</font_family>
+    <font_family type="body_en">Times New Roman</font_family>
+    <!-- 中文字体 -->
+    <font_family type="title_h1">黑体</font_family>
+    <font_family type="title_h2">黑体</font_family>
+    <font_family type="title_h3">宋体</font_family>
+    <font_family type="body">宋体</font_family>
+    <font_family type="caption">楷体</font_family>
+  </fonts>
+
+  <!-- 字号配置（中文字号） -->
+  <font_sizes>
+    <!-- 三号 = 16pt -->
+    <size element="h1" points="16"/>
+    <!-- 小三 = 15pt -->
+    <size element="h2" points="15"/>
+    <!-- 四号 = 14pt -->
+    <size element="h3" points="14"/>
+    <!-- 小四 = 12pt -->
+    <size element="body" points="12"/>
+    <!-- 五号 = 10.5pt -->
+    <size element="caption" points="10.5"/>
+  </font_sizes>
+
+  <!-- 间距配置 -->
+  <spacing>
+    <!-- 标题间距 - 不需要换页，只空一行 -->
+    <!-- H1：段前 36pt（空一行），段后 18pt -->
+    <heading_1 before="36" after="18" unit="pt"/>
+    <!-- H2：段前 24pt，段后 12pt -->
+    <heading_2 before="24" after="12" unit="pt"/>
+    <!-- H3：段前 18pt，段后 8pt -->
+    <heading_3 before="18" after="8" unit="pt"/>
+    <!-- 正文间距 -->
+    <body after="10" unit="pt"/>
+    <!-- 图注间距 -->
+    <caption after="6" unit="pt"/>
+    <!-- 行距：1.5 倍 -->
+    <line_spacing multiplier="1.5"/>
+  </spacing>
+
+  <!-- 页面布局 -->
+  <page_layout>
+    <paper_size width="210" height="297" unit="mm" name="A4"/>
+    <margins>
+      <margin position="top" value="2.54" unit="cm"/>
+      <margin position="bottom" value="2.54" unit="cm"/>
+      <margin position="left" value="3.17" unit="cm"/>
+      <margin position="right" value="2.54" unit="cm"/>
+    </margins>
+    <content_coverage target="65" unit="percent"/>
+  </page_layout>
+
+  <!-- 表格样式 -->
+  <table_styles>
+    <style name="three_line_table">
+      <header>
+        <background_color>transparent</background_color>
+        <text_color>#000000</text_color>
+        <font_weight>bold</font_weight>
+        <font_family>黑体</font_family>
+        <font_size>小四</font_size>
+        <alignment>center</alignment>
+      </header>
+      <data_rows>
+        <font_family>宋体</font_family>
+        <font_size>小四</font_size>
+        <border_width>0.75</border_width>
+        <border_color>#000000</border_color>
+        <alignment>left</alignment>
+      </data_rows>
+    </style>
+  </table_styles>
+
+  <!-- 图片标题样式 -->
+  <figure_caption>
+    <font_family>楷体</font_family>
+    <font_size>五号</font_size>
+    <text_color>#000000</text_color>
+    <alignment>center</alignment>
+    <spacing_before>6</spacing_before>
+    <spacing_after>12</spacing_after>
+    <unit>pt</unit>
+  </figure_caption>
+
+  <!-- 列表样式 -->
+  <list_styles>
+    <style name="unordered">
+      <bullet_style>bullet</bullet_style>
+      <indent hanging="0.74" unit="cm"/>
+      <font_family>宋体</font_family>
+      <font_size>小四</font_size>
+    </style>
+    <style name="ordered">
+      <number_style>decimal</number_style>
+      <indent hanging="0.74" unit="cm"/>
+      <font_family>宋体</font_family>
+      <font_size>小四</font_size>
+    </style>
+  </list_styles>
+
+  <!-- 引用样式 -->
+  <blockquote>
+    <left_indent>1.27</left_indent>
+    <right_indent>1.27</right_indent>
+    <unit>cm</unit>
+    <font_family>宋体</font_family>
+    <font_size>小四</font_size>
+    <line_spacing>1.5</line_spacing>
+  </blockquote>
+
+  <!-- 特殊要求 -->
+  <special_requirements>
+    <requirement>一级标题：黑体三号（16pt），加粗</requirement>
+    <requirement>二级标题：黑体小三号（15pt），加粗</requirement>
+    <requirement>三级标题：宋体四号（14pt），加粗</requirement>
+    <requirement>正文：宋体小四号（12pt）</requirement>
+    <requirement>图注/表注：楷体五号（10.5pt）</requirement>
+    <requirement>行距：1.5 倍行距</requirement>
+    <requirement>段后距：8pt（正文）</requirement>
+  </special_requirements>
+</style_config>
